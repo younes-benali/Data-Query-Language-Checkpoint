@@ -64,31 +64,31 @@ Add screenshots of query results here after uploading them in your repository, f
 
 ### 1️⃣ Employees Assigned to More Than One Project
 This screenshot shows the list of employees who are assigned to more than one project, along with the total number of projects per employee.
-![Employees Assigned to More Than One Project](Screenshots/QU1.PNG)
+![Employees Assigned to More Than One Project](Screenshots/QU1.png)
 
 ### 2️⃣ Projects Managed by Each Department
 This screenshot displays the list of projects managed by each department, including department label and manager name.
-![Projects Managed by Each Department](Screenshots/QU2.PNG)
+![Projects Managed by Each Department](Screenshots/QU2.png)
 
 ### 3️⃣ Employees Working on the "Website Redesign" Project
 This screenshot contains the names and roles of all employees participating in the "Website Redesign" project.
-![Employees Working on Website Redesign](Screenshots/QU3.PNG)
+![Employees Working on Website Redesign](Screenshots/QU3.png)
 
 ### 4️⃣ Department With the Highest Number of Employees
 This screenshot shows the departments ordered by number of employees, including department label and manager name.
-![Department With the Highest Number of Employees](Screenshots/QU4.PNG)
+![Department With the Highest Number of Employees](Screenshots/QU4.png)
 
 ### 5️⃣ Employees Earning More Than 60,000
 This screenshot lists employees whose salary is greater than 60,000, along with their department names.
-![Employees Earning More Than 60,000](Screenshots/QU5.PNG)
+![Employees Earning More Than 60,000](Screenshots/QU5.png)
 
 ### 6️⃣ Number of Employees Assigned to Each Project
 This screenshot shows how many employees are assigned to each project.
-![Number of Employees Assigned to Each Project](Screenshots/QU6.PNG)
+![Number of Employees Assigned to Each Project](Screenshots/QU6.png)
 
 ### 7️⃣ Summary of Employee Roles Across Projects
 This screenshot displays employee names, the projects they participate in, and their roles.
-![Employee Roles Across Projects](Screenshots/QU7.PNG)
+![Employee Roles Across Projects](Screenshots/QU7.png)
 
 ### 8️⃣ Total Salary Expenditure Per Department
 This screenshot shows the total salary expenditure for each department.
@@ -104,4 +104,4 @@ This screenshot shows the total salary expenditure for each department.
 
 
 
-![Total Salary Expenditure Per Department](Screenshots/QU8.PNG)
+![Total Salary Expenditure Per Department](Screenshots/QU8.png)
